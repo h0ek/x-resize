@@ -356,6 +356,9 @@ The solution is based on modifying and adapting what other people smarter than m
 - https://logos-red.com/blog/how-to-fix-kali-linux-qemu-resize-issue/
 - https://github.com/flexbusterman (Arch version)
 
+Related:
+- [ItsNilDev](https://github.com/ItsNilDev) – created [x-resize-multi](https://github.com/ItsNilDev/x-resize-multi), an independent implementation inspired by x-resize, focused on multi-monitor setups.
+
 # 🔎 Tested
 
 | Distribution | Version  |  Kernel   | Desktop environment |
